@@ -180,14 +180,17 @@ export default function ImportacaoPage() {
             <p className="font-semibold">Renovação</p>
             <p>
               Quando a autorização estiver perto de vencer, refaça o processo com
-              uma receita atualizada. Comece{" "}
+              uma receita atualizada.
+            </p>
+            <p>
+              Recomendação do Flor de Lei (não é regra da ANVISA): comece{" "}
               <strong>60 dias antes do vencimento</strong> para não ficar sem o
               medicamento.
             </p>
           </div>
         </div>
         <p className="source-badge">
-          Fonte: ANVISA — RDC 660/2022, Art. 15
+          Fonte: ANVISA — RDC 660/2022, arts. 8º e 9º
         </p>
       </section>
 

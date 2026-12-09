@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-07-27",
+  "lastUpdated": "2026-12-09",
   "associations": [
     {
       "id": "regenera-al",
@@ -51,8 +51,8 @@
       "nome": "ASPAEC - Associação Pauloafonsina de Estudos Canábicos",
       "estado": "BA",
       "cidade": "Paulo Afonso",
-      "telefone": "(75) 99932-0420",
-      "whatsapp": "5575999320420",
+      "telefone": "(75) 99990-0420",
+      "whatsapp": "5575999900420",
       "site": "https://aspaec.com/",
       "faixaPreco": {
         "min": 200,
@@ -424,7 +424,8 @@
       "nome": "Associação Alternativa de Apoio à Cannabis Medicinal do Brasil",
       "estado": "SC",
       "cidade": "Imbituba",
-      "telefone": "(48) 99150-0001",
+      "telefone": "(48) 99690-1965",
+      "whatsapp": "5548996901965",
       "site": "https://associacaoalternativa.com.br/",
       "faixaPreco": {
         "min": 100,

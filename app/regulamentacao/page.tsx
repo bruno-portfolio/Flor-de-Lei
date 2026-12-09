@@ -132,8 +132,9 @@ export default function RegulamentacaoPage() {
                     ordem judicial. Até 5 anos (Art.&nbsp;23). A participação
                     depende de edital de chamamento público, que{" "}
                     <strong>ainda não foi publicado</strong>. Só podem
-                    concorrer pessoas jurídicas constituídas há 2 anos ou mais
-                    (Art.&nbsp;8º).
+                    concorrer pessoas jurídicas constituídas no país até
+                    03/02/2024, ou seja, há pelo menos 2 anos na data de
+                    publicação da Resolução no DOU (03/02/2026) (Art.&nbsp;8º).
                   </td>
                   <td className="border border-cream-dark p-3 font-semibold">
                     Já em vigor
@@ -322,8 +323,17 @@ export default function RegulamentacaoPage() {
               Projeto de no mínimo <strong>12 anos</strong> de duração
             </li>
             <li>
-              Cultivo experimental previsto para o 1º semestre de 2026,
-              condicionado a inspeções da ANVISA nas instalações. Nenhum
+              Segundo a{" "}
+              <a
+                href="https://www.embrapa.br/busca-de-noticias/-/noticia/150587737/observatorio-do-canhamo-e-apresentado-durante-solenidade--comemorativa"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Embrapa (notícia de 26/11/2026)
+              </a>
+              , a ANVISA fez a visita técnica de inspeção às instalações da
+              Embrapa Recursos Genéticos e Biotecnologia, etapa necessária para
+              a liberação oficial do cultivo para fins científicos. Nenhum
               produto da pesquisa pode ser comercializado
             </li>
           </ul>
@@ -355,12 +365,12 @@ export default function RegulamentacaoPage() {
               </div>
             </div>
             <div className="flex gap-4 items-start">
-              <span className="bg-forest text-cream rounded-lg px-3 py-1 text-sm font-semibold flex-shrink-0">
-                04/ago
+              <span className="bg-bark-light text-cream rounded-lg px-3 py-1 text-sm font-semibold flex-shrink-0">
+                desde 04/ago
               </span>
               <div>
                 <p className="font-semibold">
-                  RDCs 1.011, 1.012 e 1.013 entram em vigor
+                  RDCs 1.011, 1.012 e 1.013 em vigor
                 </p>
                 <p className="text-sm text-bark-light">
                   Reclassificação da cannabis, pesquisa e produção industrial
